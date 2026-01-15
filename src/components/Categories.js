@@ -7,7 +7,7 @@ export default function Categories() {
     <div className="container">
       <h1>Session Categories</h1>
 
-      <ul classNamw="categories">
+      <ul className="categories">
         {categories.map( cat => (
           <li key={cat.id}>
             <NavLink 
